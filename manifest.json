@@ -1,38 +1,41 @@
 {
   "delete_gameloop": {
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/delete_gameloop.zip",
-    "run": "1. Delete GameLoop First.exe"
+    "run": "GameLoop_Uninstaller.exe"
   },
   "install_gameloop": {
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/install_gameloop.zip",
-    "run": "2. Install GameLoop 32Bit Offline.exe"
+    "run": "GameLoop_32Bit_Offline_Installer.exe"
   },
   "full_driver": {
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/full_driver.zip",
     "run": "Full Driver .Need Run As Administrator.cmd"
   },
+  "kr_keymap": {
+    "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/kr_keymap.zip"
+  },
   "pubgm_gl": {
     "name": "PUBG Mobile Global (4.7)",
     "package": "com.tencent.ig",
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/pubgm_gl.zip",
-    "run": "1Install PUBGM Global 4.7.exe"
+    "run": "PUBG Mobile Global 4.7.0 (32-bit + 64-bit) Installer.exe"
   },
-    "pubgm_kr": {
+  "pubgm_kr": {
     "name": "PUBG Mobile Korea (4.7)",
     "package": "com.pubg.krmobile",
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/pubgm_kr.zip",
-    "run": "1Install PUBGM Korea 4.7.exe"
+    "run": "PUBG Mobile Korea (KR) 4.7.0 (32-bit) Installer.exe"
   },
   "pubgm_tw": {
     "name": "PUBG Mobile Taiwan (4.7)",
     "package": "com.rekoo.pubgm",
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/pubgm_tw.zip",
-    "run": "1Install PUBGM Taiwan 4.7.exe"
+    "run": "PUBG Mobile Taiwan (TW) 4.7.0 (32-bit + 64-bit) Installer.exe"
   },
   "pubgm_vn": {
     "name": "PUBG Mobile Vietnam (4.7)",
     "package": "com.vng.pubgmobile",
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/pubgm_vn.zip",
-    "run": "1Install PUBGM Vietnam 4.7.exe"
+    "run": "PUBG Mobile Vietnam (VN) 4.7.0 (32-bit + 64-bit) Installer.exe"
   }
 }
