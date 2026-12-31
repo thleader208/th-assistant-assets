@@ -18,27 +18,27 @@
     "name": "PUBG Mobile Global (4.7)",
     "package": "com.tencent.ig",
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/pubgm_gl.zip",
-    "run": "PUBG Mobile Global 4.7.0 (32-bit + 64-bit) Installer.exe"
+    "run": "PUBG_Mobile_Global_4.7.0_32bit_Installer.exe"
   },
   "pubgm_kr": {
     "name": "PUBG Mobile Korea (4.7)",
     "package": "com.pubg.krmobile",
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/pubgm_kr.zip",
-    "run": "PUBG Mobile Korea (KR) 4.7.0 (32-bit) Installer.exe"
+    "run": "PUBG_Mobile_Korea_4.7.0_32bit_Installer.exe"
   },
   "pubgm_tw": {
     "name": "PUBG Mobile Taiwan (4.7)",
     "package": "com.rekoo.pubgm",
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/pubgm_tw.zip",
-    "run": "PUBG Mobile Taiwan (TW) 4.7.0 (32-bit + 64-bit) Installer.exe"
+    "run": "PUBG_Mobile_Taiwan_4.7.0_32bit_Installer.exe"
   },
   "pubgm_vn": {
     "name": "PUBG Mobile Vietnam (4.7)",
     "package": "com.vng.pubgmobile",
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/pubgm_vn.zip",
-    "run": "PUBG Mobile Vietnam (VN) 4.7.0 (32-bit + 64-bit) Installer.exe"
+    "run": "PUBG_Mobile_Vietnam_4.7.0_32bit_Installer.exe"
   },
-   "th_premium": {
+  "th_premium": {
     "url": "https://github.com/thleader208/th-assistant-assets/releases/download/v1.0/th_premium.zip",
     "run": "TH PREMIUM.exe"
   }
